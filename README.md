@@ -196,3 +196,13 @@ olist-retention-analysis/
     ├── cohort_retention.csv
     ├── delivery_retention.csv
     └── state_repeat_rates.csv
+
+```
+
+## Conclusion
+
+The main retention challenge in the Olist dataset is turning first-time buyers into repeat customers.
+
+Only 3.00% of customers placed more than one delivered order, and most repeat activity happened within the first 90 days.
+
+The clearest opportunities are to improve the first delivery experience, contact customers soon after their first purchase, and use category-specific recommendations to encourage a second order.
